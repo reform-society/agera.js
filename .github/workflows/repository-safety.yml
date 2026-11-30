@@ -1,0 +1,19 @@
+name: Repository Safety
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  merge_group:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  repository-safety:
+    name: Repository Safety
+    if: ${{ !github.event.pull_request.draft }}
+    uses: reform-society/.github-private/.github/workflows/repository-safety.yml@main
+    with:
+      base-sha: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
+      head-sha: ${{ github.event.pull_request.head.sha || github.event.merge_group.head_sha }}
