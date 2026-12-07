@@ -5,7 +5,7 @@
 
 | Owner | Client | End date | Project |
 |---|---|---|---|
-| Jens Harvard ([@Vrejf](https://github.com/Vrejf)) | Internal | ongoing | [Notion](https://app.notion.com/32c65bb80a4a8045bd82f73b9be2af43) |
+| Jens Harvard ([@Vrejf](https://github.com/Vrejf)) | Internal | 2027-03-30 | [Notion](https://app.notion.com/32c65bb80a4a8045bd82f73b9be2af43) |
 
 <!-- governance:end -->
 
